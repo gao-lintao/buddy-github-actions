@@ -42,7 +42,7 @@ TRAVEL_CONFIG_PATH = "/activity/growth/buddy/travel/config"        # GET 地点�
 HTTP_TIMEOUT = 15
 
 # 令牌有效期与到期提醒（续签时由 setup.py 自动回写为当天日期）
-TOKEN_ISSUED = "2026-10-27"   # 最近一次写入 WORKBUDDY_TOKEN 的日期（估算基准）
+TOKEN_ISSUED = "2026-11-25"   # 最近一次写入 WORKBUDDY_TOKEN 的日期（估算基准）
 TOKEN_VALID_DAYS = 28          # access token 有效期约 28 天
 TOKEN_WARN_DAYS = 7            # 剩余天数 ≤ 此值时，微信推送加醒目续签提醒
 
